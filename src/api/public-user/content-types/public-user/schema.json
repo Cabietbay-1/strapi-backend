@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "public_users",
+  "info": {
+    "singularName": "public-user",
+    "pluralName": "public-users",
+    "displayName": "Public User "
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "users_permissions_user": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "public_user"
+    }
+  }
+}
